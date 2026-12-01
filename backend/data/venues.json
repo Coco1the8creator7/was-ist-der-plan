@@ -16,7 +16,7 @@
     }
   },
   "stadthausquai|17|zurich": {
-    "checked_at": "2026-10-20T22:21:19.644669+02:00",
+    "checked_at": "2026-12-01T04:01:54.287806+01:00",
     "query": [
       "Stadthausquai",
       "17",
@@ -288,7 +288,7 @@
     }
   },
   "dorflindenstrasse|4|zurich": {
-    "checked_at": "2026-10-20T22:21:19.644669+02:00",
+    "checked_at": "2026-12-01T04:01:54.287806+01:00",
     "query": [
       "Dorflindenstrasse",
       "4",
@@ -384,7 +384,7 @@
     }
   },
   "langgrutstrasse|51|zurich": {
-    "checked_at": "2026-10-20T22:21:19.644669+02:00",
+    "checked_at": "2026-12-01T04:01:54.287806+01:00",
     "query": [
       "Langgrütstrasse",
       "51",
@@ -1268,7 +1268,7 @@
     }
   },
   "eglistrasse|1|zurich": {
-    "checked_at": "2026-10-20T22:58:56.756329+02:00",
+    "checked_at": "2026-12-01T04:01:54.287806+01:00",
     "query": [
       "Eglistrasse",
       "1",
@@ -2056,7 +2056,7 @@
     }
   },
   "haldenstrasse|95|winterthur": {
-    "checked_at": "2026-10-21T03:30:01.626493+02:00",
+    "checked_at": "2026-12-01T04:01:54.287806+01:00",
     "query": [
       "Haldenstrasse",
       "95",
@@ -2634,7 +2634,7 @@
     }
   },
   "zollikerstrasse|128|zurich": {
-    "checked_at": "2026-10-21T09:33:49.875027+02:00",
+    "checked_at": "2026-12-01T04:01:54.287806+01:00",
     "query": [
       "Zollikerstrasse",
       "128",
@@ -2723,7 +2723,7 @@
     }
   },
   "spiegelgasse|1|zurich": {
-    "checked_at": "2026-10-21T21:27:32.517409+02:00",
+    "checked_at": "2026-12-01T04:01:54.287806+01:00",
     "query": [
       "Spiegelgasse",
       "1",
@@ -3743,6 +3743,22 @@
       "coordinate_source": "geo.admin.ch official address directory",
       "coordinate_precision": "building",
       "feature_id": "302040627_0"
+    }
+  },
+  "forelstrasse|11|ostermundigen": {
+    "checked_at": "2026-12-01T04:01:54.287806+01:00",
+    "query": [
+      "Forelstrasse",
+      "11",
+      "Ostermundigen"
+    ],
+    "result": {
+      "latitude": 46.96216583251953,
+      "longitude": 7.483987808227539,
+      "address_label": "Forelstrasse 11 3072 Ostermundigen",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "191688511_0"
     }
   }
 }
