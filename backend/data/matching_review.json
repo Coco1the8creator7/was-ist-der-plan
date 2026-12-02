@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-01T03:38:38+01:00",
+  "generated_at": "2026-12-02T04:05:07+01:00",
   "candidates": [
-    {
-      "left": "gemeinde_kloten-953cffff1baec21f",
-      "right": "gemeinde_kloten-4b4d02afe7adbf5c",
-      "date": "2026-12-01",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
     {
       "left": "gemeinde_kloten-a00442172fd6dc17",
       "right": "gemeinde_kloten-04459886fc74a7b8",
@@ -245,14 +237,6 @@
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
       "right": "stadt_zuerich-5889642a3bb739b4",
       "date": "2026-12-19",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "gemeinde_kloten-cf223aea34900d00",
-      "right": "gemeinde_kloten-677065dd705e29d6",
-      "date": "2026-12-01",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
@@ -1418,6 +1402,30 @@
       "reason": "same_title_time_unverified"
     },
     {
+      "left": "dynamo-06dc83f6f741a644",
+      "right": "dynamo-2d01aee455d3b350",
+      "date": "2027-01-24",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "isc_bern-00a5720371dc6d14",
+      "right": "isc_bern-cede3a4470477ad6",
+      "date": "2026-12-05",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "isc_bern-1cf098ef7f27fe57",
+      "right": "isc_bern-cede3a4470477ad6",
+      "date": "2026-12-05",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
       "left": "gemeinde_thalwil-81192f6de2b39ef6",
       "right": "kulturzueri-fee424330628ccb5",
       "date": "2026-12-09",
@@ -1440,14 +1448,6 @@
       "score": 85,
       "level": "probable",
       "reason": "similar_title"
-    },
-    {
-      "left": "gemeinde_thalwil-461acd164d384581",
-      "right": "kulturzueri-261f64707bbb0da0",
-      "date": "2026-12-01",
-      "score": 85,
-      "level": "probable",
-      "reason": "same_title_time_unverified"
     },
     {
       "left": "gemeinde_thalwil-9fd44111c5e45f04",
@@ -1501,6 +1501,14 @@
       "left": "gemeinde_uster-c09af3514fc2bb7d",
       "right": "kulturzueri-af516c74f1f46202",
       "date": "2026-12-05",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-2c01d9b920d8ee11",
+      "right": "kulturzueri-6b570a714d58817f",
+      "date": "2026-12-06",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
