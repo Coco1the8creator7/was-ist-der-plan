@@ -128,7 +128,7 @@
     }
   },
   "baumackerstrasse|42|zurich": {
-    "checked_at": "2026-10-20T22:21:19.644669+02:00",
+    "checked_at": "2026-12-03T09:15:23.644594+01:00",
     "query": [
       "Baumackerstrasse",
       "42",
@@ -505,7 +505,7 @@
     }
   },
   "zentralstrasse|34|zurich": {
-    "checked_at": "2026-10-20T22:21:19.644669+02:00",
+    "checked_at": "2026-12-03T09:15:23.644594+01:00",
     "query": [
       "Zentralstrasse",
       "34",
@@ -1252,7 +1252,7 @@
     }
   },
   "wipkingerplatz|4|zurich": {
-    "checked_at": "2026-10-20T22:58:56.756329+02:00",
+    "checked_at": "2026-12-03T09:15:23.644594+01:00",
     "query": [
       "Wipkingerplatz",
       "4",
@@ -2771,7 +2771,7 @@
     }
   },
   "bucheggstrasse|93|zurich": {
-    "checked_at": "2026-10-22T22:24:34.869226+02:00",
+    "checked_at": "2026-12-03T09:15:23.644594+01:00",
     "query": [
       "Bucheggstrasse",
       "93",
@@ -3189,7 +3189,7 @@
     }
   },
   "todistrasse|77|thalwil": {
-    "checked_at": "2026-10-28T02:50:16.368484+01:00",
+    "checked_at": "2026-12-03T09:15:23.644594+01:00",
     "query": [
       "Tödistrasse",
       "77",
@@ -3285,7 +3285,7 @@
     }
   },
   "uraniastrasse|9|zurich": {
-    "checked_at": "2026-10-31T14:39:37.659025+01:00",
+    "checked_at": "2026-12-03T09:15:23.644594+01:00",
     "query": [
       "Uraniastrasse",
       "9",
@@ -3759,6 +3759,22 @@
       "coordinate_source": "geo.admin.ch official address directory",
       "coordinate_precision": "building",
       "feature_id": "191688511_0"
+    }
+  },
+  "sackzelg|25|zurich": {
+    "checked_at": "2026-12-03T09:15:23.644594+01:00",
+    "query": [
+      "Sackzelg",
+      "25",
+      "Zürich"
+    ],
+    "result": {
+      "latitude": 47.375633239746094,
+      "longitude": 8.49907112121582,
+      "address_label": "Sackzelg 25 8047 Zürich",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "2365116_0"
     }
   }
 }

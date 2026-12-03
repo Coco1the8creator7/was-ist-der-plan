@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:05:07+01:00",
+  "generated_at": "2026-12-03T08:51:10+01:00",
   "candidates": [
     {
       "left": "gemeinde_kloten-a00442172fd6dc17",
@@ -37,14 +37,6 @@
       "left": "gemeinde_kloten-7b723f6233b47244",
       "right": "gemeinde_kloten-02e22e644f99e6fd",
       "date": "2026-12-05",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "gemeinde_kloten-d1d0cccb968ab79e",
-      "right": "gemeinde_kloten-16434f3fa205f6b8",
-      "date": "2026-12-02",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
@@ -424,14 +416,6 @@
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
-    },
-    {
-      "left": "gemeinde_uster-645fba13d99266a1",
-      "right": "gemeinde_uster-d5c3423f93f412a1",
-      "date": "2026-12-02",
-      "score": 85,
-      "level": "probable",
-      "reason": "same_title_time_unverified"
     },
     {
       "left": "exil-24e5db468204e57b",
@@ -1426,6 +1410,174 @@
       "reason": "shared_title_tokens"
     },
     {
+      "left": "gaskessel_bern-c68348d75b40e84f",
+      "right": "gaskessel_bern-4fe46edf1f5f39e5",
+      "date": "2027-02-06",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-337d376a533a8d1f",
+      "right": "stadt_zuerich-2884c75368ca765a",
+      "date": "2027-03-03",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-337d376a533a8d1f",
+      "right": "stadt_zuerich-0063c297a1d440d1",
+      "date": "2027-03-03",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-2884c75368ca765a",
+      "right": "stadt_zuerich-0063c297a1d440d1",
+      "date": "2027-03-03",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-da750d48dc635d63",
+      "right": "stadt_zuerich-6e9e3637d30713cf",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-da750d48dc635d63",
+      "right": "stadt_zuerich-386c93d68205edca",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-6e9e3637d30713cf",
+      "right": "stadt_zuerich-386c93d68205edca",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-da750d48dc635d63",
+      "right": "stadt_zuerich-c243fb8ad52ecba0",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-6e9e3637d30713cf",
+      "right": "stadt_zuerich-c243fb8ad52ecba0",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-386c93d68205edca",
+      "right": "stadt_zuerich-c243fb8ad52ecba0",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-da750d48dc635d63",
+      "right": "stadt_zuerich-952907a521e2f504",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-6e9e3637d30713cf",
+      "right": "stadt_zuerich-952907a521e2f504",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-386c93d68205edca",
+      "right": "stadt_zuerich-952907a521e2f504",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-c243fb8ad52ecba0",
+      "right": "stadt_zuerich-952907a521e2f504",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-337d376a533a8d1f",
+      "right": "stadt_zuerich-2ef76652fdeab8fc",
+      "date": "2027-03-03",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-2884c75368ca765a",
+      "right": "stadt_zuerich-2ef76652fdeab8fc",
+      "date": "2027-03-03",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-0063c297a1d440d1",
+      "right": "stadt_zuerich-2ef76652fdeab8fc",
+      "date": "2027-03-03",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-337d376a533a8d1f",
+      "right": "stadt_zuerich-e55f92204d2e667b",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "stadt_zuerich-2884c75368ca765a",
+      "right": "stadt_zuerich-e55f92204d2e667b",
+      "date": "2027-03-03",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-0063c297a1d440d1",
+      "right": "stadt_zuerich-e55f92204d2e667b",
+      "date": "2027-03-03",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "stadt_zuerich-2ef76652fdeab8fc",
+      "right": "stadt_zuerich-e55f92204d2e667b",
+      "date": "2027-03-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
       "left": "gemeinde_thalwil-81192f6de2b39ef6",
       "right": "kulturzueri-fee424330628ccb5",
       "date": "2026-12-09",
@@ -1482,14 +1634,6 @@
       "reason": "shared_title_tokens"
     },
     {
-      "left": "petzi-e8972912cdefe883",
-      "right": "kulturzueri-7954cd83f3309e38",
-      "date": "2026-12-02",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
       "left": "gemeinde_uster-10aa435b303a62f8",
       "right": "kulturzueri-8373e9aa2e86313b",
       "date": "2026-12-03",
@@ -1512,6 +1656,22 @@
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
+    },
+    {
+      "left": "gemeinde_thalwil-351253d19a5b1b51",
+      "right": "kulturzueri-2301fdf15aefeed0",
+      "date": "2026-12-08",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "gemeinde_thalwil-3876f19622273020",
+      "right": "kulturzueri-f4a706f00fc0b296",
+      "date": "2026-12-08",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
     }
   ]
 }
