@@ -834,7 +834,7 @@
     }
   },
   "altstetterstrasse|261|zurich": {
-    "checked_at": "2026-10-20T22:29:57.367655+02:00",
+    "checked_at": "2026-12-04T22:24:00.453857+01:00",
     "query": [
       "Altstetterstrasse",
       "261",
@@ -3045,7 +3045,7 @@
     }
   },
   "englischviertelstrasse|9|zurich": {
-    "checked_at": "2026-10-25T02:24:45.191775+01:00",
+    "checked_at": "2026-12-04T22:24:00.453857+01:00",
     "query": [
       "Englischviertelstrasse",
       "9",
@@ -3374,7 +3374,7 @@
     }
   },
   "stadthausstr|6|winterthur": {
-    "checked_at": "2026-11-04T14:56:26.640441+01:00",
+    "checked_at": "2026-12-04T22:24:00.453857+01:00",
     "query": [
       "Stadthausstr.",
       "6",
@@ -3775,6 +3775,22 @@
       "coordinate_source": "geo.admin.ch official address directory",
       "coordinate_precision": "building",
       "feature_id": "2365116_0"
+    }
+  },
+  "gessnerallee|9|zurich": {
+    "checked_at": "2026-12-04T22:24:00.453857+01:00",
+    "query": [
+      "Gessnerallee",
+      "9",
+      "Zürich"
+    ],
+    "result": {
+      "latitude": 47.37425994873047,
+      "longitude": 8.533493041992188,
+      "address_label": "Gessnerallee 9 8001 Zürich",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "302040625_0"
     }
   }
 }

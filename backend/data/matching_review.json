@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:03:15+01:00",
+  "generated_at": "2026-12-04T21:59:46+01:00",
   "candidates": [
     {
       "left": "gemeinde_kloten-d7ab67e235ae67e0",
@@ -1578,6 +1578,14 @@
       "reason": "shared_title_tokens"
     },
     {
+      "left": "gonzo-9f1d67c661903c00",
+      "right": "gonzo-551797c6c1de1df9",
+      "date": "2026-12-31",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
       "left": "gemeinde_thalwil-81192f6de2b39ef6",
       "right": "kulturzueri-fee424330628ccb5",
       "date": "2026-12-09",
@@ -1680,6 +1688,22 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "exil-899cee61fefe8b39",
+      "right": "kulturzueri-21e03bff673e0c72",
+      "date": "2026-12-10",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "gemeinde_uster-c17d4089a700df0f",
+      "right": "kulturzueri-6f5376673231b141",
+      "date": "2026-12-10",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
     }
   ]
 }
