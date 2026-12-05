@@ -1,26 +1,10 @@
 {
-  "generated_at": "2026-12-04T21:59:46+01:00",
+  "generated_at": "2026-12-05T09:03:30+01:00",
   "candidates": [
-    {
-      "left": "gemeinde_kloten-d7ab67e235ae67e0",
-      "right": "gemeinde_kloten-386f6c52bf03ce79",
-      "date": "2026-12-04",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
     {
       "left": "gemeinde_kloten-9423a7e53bf43a94",
       "right": "gemeinde_kloten-d0ddd7f297773a97",
       "date": "2026-12-06",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "gemeinde_kloten-15b1959c594386a0",
-      "right": "gemeinde_kloten-ed943d8f4147faa6",
-      "date": "2026-12-04",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
@@ -1594,14 +1578,6 @@
       "reason": "similar_title"
     },
     {
-      "left": "hive-cda64ce138e2e521",
-      "right": "ubwg-437c03c71840a093",
-      "date": "2026-12-04",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
       "left": "kulturzueri-cb161586b3f691bb",
       "right": "kulturzueri-ecce0cbb273bc511",
       "date": "2026-12-11",
@@ -1688,6 +1664,14 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "friedas_ausgangheute-043b9fca5459cda1",
+      "right": "friedas_buexe-ca1cd2557f4f851c",
+      "date": "2026-12-19",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
     },
     {
       "left": "exil-899cee61fefe8b39",
