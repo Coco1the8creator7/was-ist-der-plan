@@ -1,7 +1,7 @@
 """Orchestrator: keep prior events on source failures, publish source-level quality."""
 import json
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -37,9 +37,22 @@ def event_identity(event):
     return raw_identity(event)
 
 
+def event_end_date(event, start_date):
+    try:
+        end = datetime.fromisoformat(event.get("end_at"))
+    except (TypeError, ValueError):
+        return start_date
+    if end.tzinfo is not None:
+        end = end.astimezone(TZ)
+    return max(start_date, end.date())
+
+
 def main(rebuild=False, source_filter=None):
-    now = datetime.now(TZ).isoformat(timespec="seconds")
-    today = datetime.now(TZ).date()
+    run_time = datetime.now(TZ)
+    now = run_time.isoformat(timespec="seconds")
+    today = run_time.date()
+    retention_cutoff = today - timedelta(days=7)
+    horizon = today + timedelta(days=90)
     old = load(OUT, {"events": []})
     prior = load(QUALITY, {"sources": {}})
     raw = load(RAW, {"events": old.get("events", [])})
@@ -102,7 +115,11 @@ def main(rebuild=False, source_filter=None):
                 # Only an explicitly complete, successful snapshot can retire
                 # missing records. A partial/failed crawl never deletes them.
                 observed = {event_identity(e) for e in events}
-                by_key = {k: e for k, e in by_key.items() if e.get("source") != key or k in observed}
+                # Upcoming-only source snapshots omit past events by design.
+                by_key = {
+                    k: e for k, e in by_key.items()
+                    if e.get("source") != key or k in observed or (e.get("date") or today.isoformat()) < today.isoformat()
+                }
             for event in events:
                 identity = event_identity(event)
                 past = by_key.get(identity, {})
@@ -183,10 +200,11 @@ def main(rebuild=False, source_filter=None):
     catalog = []
     for e in by_key.values():
         try:
-            if 0 <= (date.fromisoformat(e["date"]) - today).days <= 90:
-                catalog.append(e)
+            start = date.fromisoformat(e["date"])
         except (KeyError, TypeError, ValueError):
             continue
+        if start <= horizon and event_end_date(e, start) >= retention_cutoff:
+            catalog.append(e)
     # All published records, including retained historical imports, must use
     # the same three categories. Verified classifications are never downgraded.
     # Events with legacy categories are reclassified by title/source/venue/URL.
@@ -236,7 +254,7 @@ def main(rebuild=False, source_filter=None):
     # Partial source failures are reported in quality.json without failing a useful
     # overall import. Hard-fail only when no usable event data remains.
     if not catalog:
-        raise SystemExit("No valid future event data available; inspect quality.json.")
+        raise SystemExit("No valid event data available; inspect quality.json.")
 
 
 if __name__ == "__main__":
