@@ -3817,5 +3817,21 @@
       "coordinate_precision": "building",
       "feature_id": "173605_0"
     }
+  },
+  "hohlstrasse|48|zurich": {
+    "checked_at": "2026-12-08T20:11:15.812505+01:00",
+    "query": [
+      "Hohlstrasse",
+      "48",
+      "Zürich"
+    ],
+    "result": {
+      "latitude": 47.377685546875,
+      "longitude": 8.525968551635742,
+      "address_label": "Hohlstrasse 48 8004 Zürich",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "148751_0"
+    }
   }
 }

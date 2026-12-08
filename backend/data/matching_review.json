@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:19:16+01:00",
+  "generated_at": "2026-12-08T19:48:27+01:00",
   "candidates": [
     {
       "left": "gemeinde_kloten-9423a7e53bf43a94",
@@ -1026,6 +1026,22 @@
       "reason": "similar_title"
     },
     {
+      "left": "kaufleuten-1d4e62c4b0a3d4c9",
+      "right": "kaufleuten-1d4e62c4b0a3d4c9",
+      "date": "2026-12-31",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "kaufleuten-fc12a09ea0911d18",
+      "right": "kaufleuten-1d4e62c4b0a3d4c9",
+      "date": "2026-12-31",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
       "left": "gemeinde_thalwil-81192f6de2b39ef6",
       "right": "kulturzueri-fee424330628ccb5",
       "date": "2026-12-09",
@@ -1064,14 +1080,6 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
-    },
-    {
-      "left": "petzi-873f2dd1c76ef20f",
-      "right": "onthur-76b856c866d0b78c",
-      "date": "2026-12-11",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
     },
     {
       "left": "stadt_zuerich-2c01d9b920d8ee11",
