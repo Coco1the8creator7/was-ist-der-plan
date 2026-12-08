@@ -2691,7 +2691,7 @@
     "result": null
   },
   "liebestrasse|3|winterthur": {
-    "checked_at": "2026-10-21T21:27:32.517409+02:00",
+    "checked_at": "2026-12-08T03:42:02.499278+01:00",
     "query": [
       "Liebestrasse",
       "3",
@@ -3801,5 +3801,21 @@
       "Dietikon"
     ],
     "result": null
+  },
+  "saatlenstrasse|240|zurich": {
+    "checked_at": "2026-12-08T03:42:02.499278+01:00",
+    "query": [
+      "Saatlenstrasse",
+      "240",
+      "Zürich"
+    ],
+    "result": {
+      "latitude": 47.410255432128906,
+      "longitude": 8.563955307006836,
+      "address_label": "Saatlenstrasse 240 8050 Zürich",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "173605_0"
+    }
   }
 }
