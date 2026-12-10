@@ -3833,5 +3833,37 @@
       "coordinate_precision": "building",
       "feature_id": "148751_0"
     }
+  },
+  "hadlaubstrasse|106|zurich": {
+    "checked_at": "2026-12-11T00:35:17.204311+01:00",
+    "query": [
+      "Hadlaubstrasse",
+      "106",
+      "Zürich"
+    ],
+    "result": {
+      "latitude": 47.38880920410156,
+      "longitude": 8.551539421081543,
+      "address_label": "Hadlaubstrasse 106 8006 Zürich",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "3169237_0"
+    }
+  },
+  "schulstrasse|44|zurich": {
+    "checked_at": "2026-12-11T00:35:17.204311+01:00",
+    "query": [
+      "Schulstrasse",
+      "44",
+      "Zürich"
+    ],
+    "result": {
+      "latitude": 47.4107551574707,
+      "longitude": 8.543564796447754,
+      "address_label": "Schulstrasse 44 8050 Zürich",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "3169541_0"
+    }
   }
 }
