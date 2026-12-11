@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:08:57+01:00",
+  "generated_at": "2026-12-11T16:24:51+01:00",
   "candidates": [
     {
       "left": "gemeinde_kloten-9423a7e53bf43a94",
@@ -1040,6 +1040,70 @@
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
+    },
+    {
+      "left": "dynamo-7c02c7863f7bab01",
+      "right": "dynamo-dfe7d98845fa0271",
+      "date": "2026-12-13",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "dynamo-eb28cd2f691be9c5",
+      "right": "dynamo-dfe7d98845fa0271",
+      "date": "2026-12-13",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "gemeinde_koeniz-a051e88c3971f67d",
+      "right": "gemeinde_koeniz-4bdb0cc6ec6ae74f",
+      "date": "2026-12-13",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "gemeinde_uster-72df40e1a1d6e987",
+      "right": "gemeinde_uster-b3f1b62ae0be60b4",
+      "date": "2027-01-03",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "gemeinde_uster-500e22d1295a484e",
+      "right": "gemeinde_uster-6c6d581fa049cb1a",
+      "date": "2027-01-10",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "gemeinde_uster-382c5f6827e91966",
+      "right": "gemeinde_uster-185dbe1110522128",
+      "date": "2027-01-17",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "gemeinde_uster-910aac0b7f0ce1da",
+      "right": "gemeinde_uster-db2509df75c1b716",
+      "date": "2027-01-24",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "gemeinde_uster-c3e142cfc3d82c4b",
+      "right": "gemeinde_uster-712fc5becddfc08f",
+      "date": "2027-01-25",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
     },
     {
       "left": "gemeinde_thalwil-81192f6de2b39ef6",
