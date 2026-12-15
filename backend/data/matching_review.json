@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:32:17+01:00",
+  "generated_at": "2026-12-15T15:10:50+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-4f8978ad9bedec1b",
@@ -626,6 +626,46 @@
       "reason": "same_title_time_unverified"
     },
     {
+      "left": "gemeinde_kloten-9baea9ea5b2c8f19",
+      "right": "gemeinde_kloten-ee6533ba3f08d36d",
+      "date": "2027-01-05",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "gemeinde_kloten-9baea9ea5b2c8f19",
+      "right": "gemeinde_kloten-58e189c8be055266",
+      "date": "2027-01-05",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "gemeinde_kloten-ee6533ba3f08d36d",
+      "right": "gemeinde_kloten-58e189c8be055266",
+      "date": "2027-01-05",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "gemeinde_kloten-029c607953d48419",
+      "right": "gemeinde_kloten-5f373a966a731fd7",
+      "date": "2027-01-12",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "kaufleuten-21617f577d367262",
+      "right": "kaufleuten-21617f577d367262",
+      "date": "2027-02-20",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
       "left": "gemeinde_thalwil-81192f6de2b39ef6",
       "right": "kulturzueri-fee424330628ccb5",
       "date": "2026-12-09",
@@ -752,6 +792,14 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "exil-57fe3205fb75a231",
+      "right": "ubwg-dbdc42558012e52f",
+      "date": "2027-01-09",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
     }
   ]
 }
