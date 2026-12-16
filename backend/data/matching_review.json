@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:42:45+01:00",
+  "generated_at": "2026-12-16T22:14:45+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
@@ -530,6 +530,14 @@
       "reason": "same_title_time_unverified"
     },
     {
+      "left": "kaufleuten-eb8227528df04949",
+      "right": "kaufleuten-eb8227528df04949",
+      "date": "2027-01-19",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
       "left": "gemeinde_thalwil-81192f6de2b39ef6",
       "right": "kulturzueri-fee424330628ccb5",
       "date": "2026-12-09",
@@ -640,6 +648,14 @@
       "score": 85,
       "level": "probable",
       "reason": "similar_title"
+    },
+    {
+      "left": "friedas_buexe-267c0f02ad4464d8",
+      "right": "friedas_buexe-fa158452d2076482",
+      "date": "2026-12-18",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
     }
   ]
 }
