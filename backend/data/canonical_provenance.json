@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:38:25+01:00",
+  "generated_at": "2026-12-18T14:01:35+01:00",
   "events": [
     {
       "id": "gemeinde_thalwil-58d4b9747ef3450f",
@@ -23599,7 +23599,6 @@
         "classification_context": "petzi",
         "doors_time": "petzi",
         "ticket_url": "petzi",
-        "retained_fields": "petzi",
         "first_seen": "petzi",
         "last_seen": "petzi"
       },
@@ -45096,6 +45095,36 @@
       "match_confidence": "independent"
     },
     {
+      "id": "friedas_ausgangheute-afa1c1935f74d06d",
+      "raw_keys": [
+        "('friedas_ausgangheute', 'https://ausgangheute.ch/event/ra-2611591', '2026-12-31', '22:00', 'silvester house minimal')"
+      ],
+      "field_sources": {
+        "title": "friedas_ausgangheute",
+        "date": "friedas_ausgangheute",
+        "time": "friedas_ausgangheute",
+        "start_at": "friedas_ausgangheute",
+        "time_unknown": "friedas_ausgangheute",
+        "venue": "friedas_ausgangheute",
+        "category": "friedas_ausgangheute",
+        "tags": "friedas_ausgangheute",
+        "status": "friedas_ausgangheute",
+        "latitude": "friedas_ausgangheute",
+        "longitude": "friedas_ausgangheute",
+        "city": "friedas_ausgangheute",
+        "municipality": "friedas_ausgangheute",
+        "region": "friedas_ausgangheute",
+        "address": "friedas_ausgangheute",
+        "country": "friedas_ausgangheute",
+        "date_precision": "friedas_ausgangheute",
+        "first_seen": "friedas_ausgangheute",
+        "last_seen": "friedas_ausgangheute",
+        "coordinate_source": "friedas_ausgangheute",
+        "coordinate_precision": "friedas_ausgangheute"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "ubwg-5ef42bba0e547a25",
       "raw_keys": [
         "('ubwg', '173318', '2026-12-31')"
@@ -45248,7 +45277,31 @@
         "first_seen": "plaza",
         "last_seen": "plaza"
       },
-      "match_confidence": "independent"
+      "match_confidence": "uncertain"
+    },
+    {
+      "id": "plaza-7e4538d9a180cbb2-466060dcf0",
+      "raw_keys": [
+        "('plaza', 'https://tickets.plaza-zurich.ch/de/events/silvesterparty-2026-2027-2026-12-31', '2026-12-31', '22:00', 'silvesterparty 2026 on 3 floors')"
+      ],
+      "field_sources": {
+        "title": "plaza",
+        "date": "plaza",
+        "time": "plaza",
+        "start_at": "plaza",
+        "time_unknown": "plaza",
+        "venue": "plaza",
+        "category": "plaza",
+        "tags": "plaza",
+        "status": "plaza",
+        "price_chf": "plaza",
+        "image_url": "plaza",
+        "image_source": "plaza",
+        "image_type": "plaza",
+        "first_seen": "plaza",
+        "last_seen": "plaza"
+      },
+      "match_confidence": "uncertain"
     },
     {
       "id": "kaufleuten-fc12a09ea0911d18",
@@ -46264,6 +46317,46 @@
         "coordinate_source": "ubwg",
         "first_seen": "ubwg",
         "last_seen": "ubwg"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "kulturzueri-f16bf90c219aa25a",
+      "raw_keys": [
+        "('kulturzueri', 'https://www.kulturzueri.ch/db/veranstaltungen/100072-11361-die_reise_nach_tokio-tky_monogatari/|15:00', '2027-01-01')"
+      ],
+      "field_sources": {
+        "title": "kulturzueri",
+        "date": "kulturzueri",
+        "time": "kulturzueri",
+        "start_at": "kulturzueri",
+        "time_unknown": "kulturzueri",
+        "venue": "kulturzueri",
+        "category": "kulturzueri",
+        "tags": "kulturzueri",
+        "status": "kulturzueri",
+        "description": "kulturzueri",
+        "latitude": "kulturzueri",
+        "longitude": "kulturzueri",
+        "image_url": "kulturzueri",
+        "image_source": "kulturzueri",
+        "image_type": "kulturzueri",
+        "region": "kulturzueri",
+        "city": "kulturzueri",
+        "municipality": "kulturzueri",
+        "country": "kulturzueri",
+        "original_title": "kulturzueri",
+        "address": "kulturzueri",
+        "organizer": "kulturzueri",
+        "ticket_url": "kulturzueri",
+        "original_event_url": "kulturzueri",
+        "source_event_id": "kulturzueri",
+        "classification_context": "kulturzueri",
+        "end_at": "kulturzueri",
+        "first_seen": "kulturzueri",
+        "last_seen": "kulturzueri",
+        "coordinate_source": "kulturzueri",
+        "coordinate_precision": "kulturzueri"
       },
       "match_confidence": "independent"
     },
@@ -63988,7 +64081,36 @@
         "first_seen": "dampfzentrale_bern",
         "last_seen": "dampfzentrale_bern"
       },
-      "match_confidence": "independent"
+      "match_confidence": "uncertain"
+    },
+    {
+      "id": "dampfzentrale_bern-2c28814cef309f42",
+      "raw_keys": [
+        "('dampfzentrale_bern', 'https://dampfzentrale.ch/event/happy-hype_januar-2027', '2027-01-22', '10:30', 'wegen krankheit verschoben ouinch ouinch x mulah')"
+      ],
+      "field_sources": {
+        "title": "dampfzentrale_bern",
+        "date": "dampfzentrale_bern",
+        "time": "dampfzentrale_bern",
+        "start_at": "dampfzentrale_bern",
+        "time_unknown": "dampfzentrale_bern",
+        "venue": "dampfzentrale_bern",
+        "category": "dampfzentrale_bern",
+        "tags": "dampfzentrale_bern",
+        "status": "dampfzentrale_bern",
+        "description": "dampfzentrale_bern",
+        "image_url": "dampfzentrale_bern",
+        "image_source": "dampfzentrale_bern",
+        "image_type": "dampfzentrale_bern",
+        "municipality": "dampfzentrale_bern",
+        "city": "dampfzentrale_bern",
+        "region": "dampfzentrale_bern",
+        "canton": "dampfzentrale_bern",
+        "country": "dampfzentrale_bern",
+        "first_seen": "dampfzentrale_bern",
+        "last_seen": "dampfzentrale_bern"
+      },
+      "match_confidence": "uncertain"
     },
     {
       "id": "kulturzueri-17bb0014c1dbd55a",
@@ -65609,6 +65731,41 @@
       "match_confidence": "independent"
     },
     {
+      "id": "ubwg-d0dc45124a0cb3d2",
+      "raw_keys": [
+        "('ubwg', '174984', '2027-01-23')"
+      ],
+      "field_sources": {
+        "title": "ubwg",
+        "date": "ubwg",
+        "time": "ubwg",
+        "start_at": "ubwg",
+        "time_unknown": "ubwg",
+        "venue": "ubwg",
+        "category": "ubwg",
+        "tags": "ubwg",
+        "status": "ubwg",
+        "description": "ubwg",
+        "latitude": "ubwg",
+        "longitude": "ubwg",
+        "image_url": "ubwg",
+        "image_source": "ubwg",
+        "image_type": "ubwg",
+        "region": "ubwg",
+        "city": "ubwg",
+        "municipality": "ubwg",
+        "country": "ubwg",
+        "original_title": "ubwg",
+        "source_event_id": "ubwg",
+        "address": "ubwg",
+        "classification_context": "ubwg",
+        "coordinate_source": "ubwg",
+        "first_seen": "ubwg",
+        "last_seen": "ubwg"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "dynamo-314986c0a99a06f0",
       "raw_keys": [
         "('dynamo', 'https://dynamo.ch/veranstaltung/blaues-pony-festival-2027', '2027-01-23', '19:00', 'blaues pony festival 2027')"
@@ -65891,7 +66048,7 @@
         "first_seen": "dampfzentrale_bern",
         "last_seen": "dampfzentrale_bern"
       },
-      "match_confidence": "independent"
+      "match_confidence": "uncertain"
     },
     {
       "id": "bierhuebeli_bern-61a9f5e98554c697",
@@ -65921,6 +66078,35 @@
         "last_seen": "bierhuebeli_bern"
       },
       "match_confidence": "independent"
+    },
+    {
+      "id": "dampfzentrale_bern-a7fb70b4ee0610a1",
+      "raw_keys": [
+        "('dampfzentrale_bern', 'https://dampfzentrale.ch/event/happy-hype_januar-2027', '2027-01-23', '20:00', 'wegen krankheit verschoben ouinch ouinch x mulah')"
+      ],
+      "field_sources": {
+        "title": "dampfzentrale_bern",
+        "date": "dampfzentrale_bern",
+        "time": "dampfzentrale_bern",
+        "start_at": "dampfzentrale_bern",
+        "time_unknown": "dampfzentrale_bern",
+        "venue": "dampfzentrale_bern",
+        "category": "dampfzentrale_bern",
+        "tags": "dampfzentrale_bern",
+        "status": "dampfzentrale_bern",
+        "description": "dampfzentrale_bern",
+        "image_url": "dampfzentrale_bern",
+        "image_source": "dampfzentrale_bern",
+        "image_type": "dampfzentrale_bern",
+        "municipality": "dampfzentrale_bern",
+        "city": "dampfzentrale_bern",
+        "region": "dampfzentrale_bern",
+        "canton": "dampfzentrale_bern",
+        "country": "dampfzentrale_bern",
+        "first_seen": "dampfzentrale_bern",
+        "last_seen": "dampfzentrale_bern"
+      },
+      "match_confidence": "uncertain"
     },
     {
       "id": "petzi-87870ab5f27bf2ec",
@@ -67035,6 +67221,7 @@
         "image_url": "kaufleuten",
         "image_source": "kaufleuten",
         "image_type": "kaufleuten",
+        "retained_fields": "kaufleuten",
         "first_seen": "kaufleuten",
         "last_seen": "kaufleuten"
       },
@@ -77562,6 +77749,46 @@
       "match_confidence": "independent"
     },
     {
+      "id": "kulturzueri-07662cba364ba138",
+      "raw_keys": [
+        "('kulturzueri', 'https://www.kulturzueri.ch/db/veranstaltungen/100072-11361-die_reise_nach_tokio-tky_monogatari/|20:45', '2027-02-08')"
+      ],
+      "field_sources": {
+        "title": "kulturzueri",
+        "date": "kulturzueri",
+        "time": "kulturzueri",
+        "start_at": "kulturzueri",
+        "time_unknown": "kulturzueri",
+        "venue": "kulturzueri",
+        "category": "kulturzueri",
+        "tags": "kulturzueri",
+        "status": "kulturzueri",
+        "description": "kulturzueri",
+        "latitude": "kulturzueri",
+        "longitude": "kulturzueri",
+        "image_url": "kulturzueri",
+        "image_source": "kulturzueri",
+        "image_type": "kulturzueri",
+        "region": "kulturzueri",
+        "city": "kulturzueri",
+        "municipality": "kulturzueri",
+        "country": "kulturzueri",
+        "original_title": "kulturzueri",
+        "address": "kulturzueri",
+        "organizer": "kulturzueri",
+        "ticket_url": "kulturzueri",
+        "original_event_url": "kulturzueri",
+        "source_event_id": "kulturzueri",
+        "classification_context": "kulturzueri",
+        "end_at": "kulturzueri",
+        "first_seen": "kulturzueri",
+        "last_seen": "kulturzueri",
+        "coordinate_source": "kulturzueri",
+        "coordinate_precision": "kulturzueri"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "gemeinde_thalwil-8dc0917d4a12c942",
       "raw_keys": [
         "('gemeinde_thalwil', '7724521', '2027-02-09')"
@@ -79954,6 +80181,80 @@
       "match_confidence": "independent"
     },
     {
+      "id": "rote_fabrik-c4a6028b207dda27",
+      "raw_keys": [
+        "('rote_fabrik', '34558', '2027-02-12')"
+      ],
+      "field_sources": {
+        "title": "rote_fabrik",
+        "date": "rote_fabrik",
+        "time": "rote_fabrik",
+        "start_at": "rote_fabrik",
+        "time_unknown": "rote_fabrik",
+        "venue": "rote_fabrik",
+        "category": "rote_fabrik",
+        "tags": "rote_fabrik",
+        "status": "rote_fabrik",
+        "description": "rote_fabrik",
+        "latitude": "rote_fabrik",
+        "longitude": "rote_fabrik",
+        "region": "rote_fabrik",
+        "city": "rote_fabrik",
+        "municipality": "rote_fabrik",
+        "country": "rote_fabrik",
+        "original_title": "rote_fabrik",
+        "source_event_id": "rote_fabrik",
+        "doors_time": "rote_fabrik",
+        "ticket_url": "rote_fabrik",
+        "venue_id": "rote_fabrik",
+        "address": "rote_fabrik",
+        "canton": "rote_fabrik",
+        "classification_context": "rote_fabrik",
+        "price_text": "rote_fabrik",
+        "end_at": "rote_fabrik",
+        "first_seen": "rote_fabrik",
+        "last_seen": "rote_fabrik",
+        "coordinate_source": "rote_fabrik",
+        "coordinate_precision": "rote_fabrik"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "petzi-a9c2c4a3fc62a36d",
+      "raw_keys": [
+        "('petzi', '66030', '2027-02-12')"
+      ],
+      "field_sources": {
+        "title": "petzi",
+        "date": "petzi",
+        "time": "petzi",
+        "start_at": "petzi",
+        "time_unknown": "petzi",
+        "venue": "petzi",
+        "category": "petzi",
+        "tags": "petzi",
+        "status": "petzi",
+        "price_chf": "petzi",
+        "description": "petzi",
+        "image_url": "petzi",
+        "image_source": "petzi",
+        "image_type": "petzi",
+        "region": "petzi",
+        "city": "petzi",
+        "municipality": "petzi",
+        "country": "petzi",
+        "original_title": "petzi",
+        "organizer": "petzi",
+        "source_event_id": "petzi",
+        "classification_context": "petzi",
+        "doors_time": "petzi",
+        "ticket_url": "petzi",
+        "first_seen": "petzi",
+        "last_seen": "petzi"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "petzi-ee0ab7cd779a5a2e",
       "raw_keys": [
         "('petzi', '65555', '2027-02-12')"
@@ -80939,6 +81240,46 @@
       "match_confidence": "independent"
     },
     {
+      "id": "kulturzueri-0c8868c3aec99ae0",
+      "raw_keys": [
+        "('kulturzueri', 'https://www.kulturzueri.ch/db/veranstaltungen/100072-11361-die_reise_nach_tokio-tky_monogatari/|20:45', '2027-02-13')"
+      ],
+      "field_sources": {
+        "title": "kulturzueri",
+        "date": "kulturzueri",
+        "time": "kulturzueri",
+        "start_at": "kulturzueri",
+        "time_unknown": "kulturzueri",
+        "venue": "kulturzueri",
+        "category": "kulturzueri",
+        "tags": "kulturzueri",
+        "status": "kulturzueri",
+        "description": "kulturzueri",
+        "latitude": "kulturzueri",
+        "longitude": "kulturzueri",
+        "image_url": "kulturzueri",
+        "image_source": "kulturzueri",
+        "image_type": "kulturzueri",
+        "region": "kulturzueri",
+        "city": "kulturzueri",
+        "municipality": "kulturzueri",
+        "country": "kulturzueri",
+        "original_title": "kulturzueri",
+        "address": "kulturzueri",
+        "organizer": "kulturzueri",
+        "ticket_url": "kulturzueri",
+        "original_event_url": "kulturzueri",
+        "source_event_id": "kulturzueri",
+        "classification_context": "kulturzueri",
+        "end_at": "kulturzueri",
+        "first_seen": "kulturzueri",
+        "last_seen": "kulturzueri",
+        "coordinate_source": "kulturzueri",
+        "coordinate_precision": "kulturzueri"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "kaufleuten-aec855798680486d",
       "raw_keys": [
         "('kaufleuten', 'https://kaufleuten.ch/event/damian-lazarus-1', '2027-02-13', '23:00', 'damian lazarus')"
@@ -80959,6 +81300,35 @@
         "image_type": "kaufleuten",
         "first_seen": "kaufleuten",
         "last_seen": "kaufleuten"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "bierhuebeli_bern-443a1c91d3f2ffa0",
+      "raw_keys": [
+        "('bierhuebeli_bern', 'https://bierhuebeli.ch/event/smooth-operator-party', '2027-02-13', '23:00', 'smooth operator party')"
+      ],
+      "field_sources": {
+        "title": "bierhuebeli_bern",
+        "date": "bierhuebeli_bern",
+        "time": "bierhuebeli_bern",
+        "start_at": "bierhuebeli_bern",
+        "time_unknown": "bierhuebeli_bern",
+        "venue": "bierhuebeli_bern",
+        "category": "bierhuebeli_bern",
+        "tags": "bierhuebeli_bern",
+        "status": "bierhuebeli_bern",
+        "description": "bierhuebeli_bern",
+        "image_url": "bierhuebeli_bern",
+        "image_source": "bierhuebeli_bern",
+        "image_type": "bierhuebeli_bern",
+        "municipality": "bierhuebeli_bern",
+        "city": "bierhuebeli_bern",
+        "region": "bierhuebeli_bern",
+        "canton": "bierhuebeli_bern",
+        "country": "bierhuebeli_bern",
+        "first_seen": "bierhuebeli_bern",
+        "last_seen": "bierhuebeli_bern"
       },
       "match_confidence": "independent"
     },
@@ -83127,6 +83497,48 @@
       "match_confidence": "independent"
     },
     {
+      "id": "rote_fabrik-c51c5113f423cb48",
+      "raw_keys": [
+        "('rote_fabrik', '34533', '2027-02-19')"
+      ],
+      "field_sources": {
+        "title": "rote_fabrik",
+        "date": "rote_fabrik",
+        "time": "rote_fabrik",
+        "start_at": "rote_fabrik",
+        "time_unknown": "rote_fabrik",
+        "venue": "rote_fabrik",
+        "category": "rote_fabrik",
+        "tags": "rote_fabrik",
+        "status": "rote_fabrik",
+        "description": "rote_fabrik",
+        "latitude": "rote_fabrik",
+        "longitude": "rote_fabrik",
+        "image_url": "rote_fabrik",
+        "image_source": "rote_fabrik",
+        "image_type": "rote_fabrik",
+        "region": "rote_fabrik",
+        "city": "rote_fabrik",
+        "municipality": "rote_fabrik",
+        "country": "rote_fabrik",
+        "original_title": "rote_fabrik",
+        "source_event_id": "rote_fabrik",
+        "doors_time": "rote_fabrik",
+        "ticket_url": "rote_fabrik",
+        "venue_id": "rote_fabrik",
+        "address": "rote_fabrik",
+        "canton": "rote_fabrik",
+        "classification_context": "rote_fabrik",
+        "price_text": "rote_fabrik",
+        "end_at": "rote_fabrik",
+        "first_seen": "rote_fabrik",
+        "last_seen": "rote_fabrik",
+        "coordinate_source": "rote_fabrik",
+        "coordinate_precision": "rote_fabrik"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "gaskessel_bern-995fc8cb1e0f5fca",
       "raw_keys": [
         "('gaskessel_bern', 'https://gaskessel.ch/programm', '2027-02-19', '20:00', 'lenny')"
@@ -83588,6 +84000,48 @@
       "match_confidence": "independent"
     },
     {
+      "id": "rote_fabrik-8809b10864eeaedc",
+      "raw_keys": [
+        "('rote_fabrik', '34534', '2027-02-20')"
+      ],
+      "field_sources": {
+        "title": "rote_fabrik",
+        "date": "rote_fabrik",
+        "time": "rote_fabrik",
+        "start_at": "rote_fabrik",
+        "time_unknown": "rote_fabrik",
+        "venue": "rote_fabrik",
+        "category": "rote_fabrik",
+        "tags": "rote_fabrik",
+        "status": "rote_fabrik",
+        "description": "rote_fabrik",
+        "latitude": "rote_fabrik",
+        "longitude": "rote_fabrik",
+        "image_url": "rote_fabrik",
+        "image_source": "rote_fabrik",
+        "image_type": "rote_fabrik",
+        "region": "rote_fabrik",
+        "city": "rote_fabrik",
+        "municipality": "rote_fabrik",
+        "country": "rote_fabrik",
+        "original_title": "rote_fabrik",
+        "source_event_id": "rote_fabrik",
+        "doors_time": "rote_fabrik",
+        "ticket_url": "rote_fabrik",
+        "venue_id": "rote_fabrik",
+        "address": "rote_fabrik",
+        "canton": "rote_fabrik",
+        "classification_context": "rote_fabrik",
+        "price_text": "rote_fabrik",
+        "end_at": "rote_fabrik",
+        "first_seen": "rote_fabrik",
+        "last_seen": "rote_fabrik",
+        "coordinate_source": "rote_fabrik",
+        "coordinate_precision": "rote_fabrik"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "exil-d8210c32c6bdf87b",
       "raw_keys": [
         "('exil', 'https://exil.club/events/karate-andi-2027', '2027-02-20', '20:00', 'karate andi')"
@@ -84004,6 +84458,72 @@
       "match_confidence": "independent"
     },
     {
+      "id": "rote_fabrik-6fe6d788bae846ec",
+      "raw_keys": [
+        "('rote_fabrik', '34535', '2027-02-21')"
+      ],
+      "field_sources": {
+        "title": "rote_fabrik",
+        "date": "rote_fabrik",
+        "time": "rote_fabrik",
+        "start_at": "rote_fabrik",
+        "time_unknown": "rote_fabrik",
+        "venue": "rote_fabrik",
+        "category": "rote_fabrik",
+        "tags": "rote_fabrik",
+        "status": "rote_fabrik",
+        "description": "rote_fabrik",
+        "latitude": "rote_fabrik",
+        "longitude": "rote_fabrik",
+        "image_url": "rote_fabrik",
+        "image_source": "rote_fabrik",
+        "image_type": "rote_fabrik",
+        "region": "rote_fabrik",
+        "city": "rote_fabrik",
+        "municipality": "rote_fabrik",
+        "country": "rote_fabrik",
+        "original_title": "rote_fabrik",
+        "source_event_id": "rote_fabrik",
+        "doors_time": "rote_fabrik",
+        "ticket_url": "rote_fabrik",
+        "venue_id": "rote_fabrik",
+        "address": "rote_fabrik",
+        "canton": "rote_fabrik",
+        "classification_context": "rote_fabrik",
+        "price_text": "rote_fabrik",
+        "end_at": "rote_fabrik",
+        "first_seen": "rote_fabrik",
+        "last_seen": "rote_fabrik",
+        "coordinate_source": "rote_fabrik",
+        "coordinate_precision": "rote_fabrik"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "kaufleuten-32c175cae9b0ab45",
+      "raw_keys": [
+        "('kaufleuten', 'https://kaufleuten.ch/event/late-night-switzerland-mit-stefan-bsser-comedy-srf-19', '2027-02-21', '18:00', 'late night switzerland von srf mit stefan busser comedy')"
+      ],
+      "field_sources": {
+        "title": "kaufleuten",
+        "date": "kaufleuten",
+        "time": "kaufleuten",
+        "start_at": "kaufleuten",
+        "time_unknown": "kaufleuten",
+        "venue": "kaufleuten",
+        "category": "kaufleuten",
+        "tags": "kaufleuten",
+        "status": "kaufleuten",
+        "price_chf": "kaufleuten",
+        "image_url": "kaufleuten",
+        "image_source": "kaufleuten",
+        "image_type": "kaufleuten",
+        "first_seen": "kaufleuten",
+        "last_seen": "kaufleuten"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "exil-b9de1ffee66359bf",
       "raw_keys": [
         "('exil', 'https://exil.club/events/mr-cutts', '2027-02-21', '20:00', 'mr cutts')"
@@ -84390,6 +84910,48 @@
         "country": "gemeinde_koeniz",
         "first_seen": "gemeinde_koeniz",
         "last_seen": "gemeinde_koeniz"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "rote_fabrik-0a466156bee23233",
+      "raw_keys": [
+        "('rote_fabrik', '34536', '2027-02-23')"
+      ],
+      "field_sources": {
+        "title": "rote_fabrik",
+        "date": "rote_fabrik",
+        "time": "rote_fabrik",
+        "start_at": "rote_fabrik",
+        "time_unknown": "rote_fabrik",
+        "venue": "rote_fabrik",
+        "category": "rote_fabrik",
+        "tags": "rote_fabrik",
+        "status": "rote_fabrik",
+        "description": "rote_fabrik",
+        "latitude": "rote_fabrik",
+        "longitude": "rote_fabrik",
+        "image_url": "rote_fabrik",
+        "image_source": "rote_fabrik",
+        "image_type": "rote_fabrik",
+        "region": "rote_fabrik",
+        "city": "rote_fabrik",
+        "municipality": "rote_fabrik",
+        "country": "rote_fabrik",
+        "original_title": "rote_fabrik",
+        "source_event_id": "rote_fabrik",
+        "doors_time": "rote_fabrik",
+        "ticket_url": "rote_fabrik",
+        "venue_id": "rote_fabrik",
+        "address": "rote_fabrik",
+        "canton": "rote_fabrik",
+        "classification_context": "rote_fabrik",
+        "price_text": "rote_fabrik",
+        "end_at": "rote_fabrik",
+        "first_seen": "rote_fabrik",
+        "last_seen": "rote_fabrik",
+        "coordinate_source": "rote_fabrik",
+        "coordinate_precision": "rote_fabrik"
       },
       "match_confidence": "independent"
     },
@@ -84856,6 +85418,48 @@
         "country": "gemeinde_koeniz",
         "first_seen": "gemeinde_koeniz",
         "last_seen": "gemeinde_koeniz"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "rote_fabrik-89c135384f9d6273",
+      "raw_keys": [
+        "('rote_fabrik', '34537', '2027-02-24')"
+      ],
+      "field_sources": {
+        "title": "rote_fabrik",
+        "date": "rote_fabrik",
+        "time": "rote_fabrik",
+        "start_at": "rote_fabrik",
+        "time_unknown": "rote_fabrik",
+        "venue": "rote_fabrik",
+        "category": "rote_fabrik",
+        "tags": "rote_fabrik",
+        "status": "rote_fabrik",
+        "description": "rote_fabrik",
+        "latitude": "rote_fabrik",
+        "longitude": "rote_fabrik",
+        "image_url": "rote_fabrik",
+        "image_source": "rote_fabrik",
+        "image_type": "rote_fabrik",
+        "region": "rote_fabrik",
+        "city": "rote_fabrik",
+        "municipality": "rote_fabrik",
+        "country": "rote_fabrik",
+        "original_title": "rote_fabrik",
+        "source_event_id": "rote_fabrik",
+        "doors_time": "rote_fabrik",
+        "ticket_url": "rote_fabrik",
+        "venue_id": "rote_fabrik",
+        "address": "rote_fabrik",
+        "canton": "rote_fabrik",
+        "classification_context": "rote_fabrik",
+        "price_text": "rote_fabrik",
+        "end_at": "rote_fabrik",
+        "first_seen": "rote_fabrik",
+        "last_seen": "rote_fabrik",
+        "coordinate_source": "rote_fabrik",
+        "coordinate_precision": "rote_fabrik"
       },
       "match_confidence": "independent"
     },
@@ -86805,6 +87409,30 @@
         "retained_fields": "kulturzueri",
         "first_seen": "kulturzueri",
         "last_seen": "kulturzueri"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "kaufleuten-ff6d32d55a069c8f",
+      "raw_keys": [
+        "('kaufleuten', 'https://kaufleuten.ch/event/late-night-switzerland-mit-stefan-bsser-comedy-srf-20', '2027-02-28', '18:00', 'late night switzerland von srf mit stefan busser comedy')"
+      ],
+      "field_sources": {
+        "title": "kaufleuten",
+        "date": "kaufleuten",
+        "time": "kaufleuten",
+        "start_at": "kaufleuten",
+        "time_unknown": "kaufleuten",
+        "venue": "kaufleuten",
+        "category": "kaufleuten",
+        "tags": "kaufleuten",
+        "status": "kaufleuten",
+        "price_chf": "kaufleuten",
+        "image_url": "kaufleuten",
+        "image_source": "kaufleuten",
+        "image_type": "kaufleuten",
+        "first_seen": "kaufleuten",
+        "last_seen": "kaufleuten"
       },
       "match_confidence": "independent"
     },
@@ -89917,6 +90545,30 @@
       "match_confidence": "independent"
     },
     {
+      "id": "kaufleuten-2b0120c68ddf6037",
+      "raw_keys": [
+        "('kaufleuten', 'https://kaufleuten.ch/event/late-night-switzerland-mit-stefan-bsser-comedy-srf-21', '2027-03-07', '18:00', 'late night switzerland von srf mit stefan busser comedy')"
+      ],
+      "field_sources": {
+        "title": "kaufleuten",
+        "date": "kaufleuten",
+        "time": "kaufleuten",
+        "start_at": "kaufleuten",
+        "time_unknown": "kaufleuten",
+        "venue": "kaufleuten",
+        "category": "kaufleuten",
+        "tags": "kaufleuten",
+        "status": "kaufleuten",
+        "price_chf": "kaufleuten",
+        "image_url": "kaufleuten",
+        "image_source": "kaufleuten",
+        "image_type": "kaufleuten",
+        "first_seen": "kaufleuten",
+        "last_seen": "kaufleuten"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "kulturzueri-23532ce75317567b",
       "raw_keys": [
         "('kulturzueri', 'https://www.kulturzueri.ch/db/veranstaltungen/41795-820-melody-1/|18:00', '2027-03-07')"
@@ -92009,6 +92661,30 @@
         "country": "gemeinde_koeniz",
         "first_seen": "gemeinde_koeniz",
         "last_seen": "gemeinde_koeniz"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "kaufleuten-41d5f2df13d5944f",
+      "raw_keys": [
+        "('kaufleuten', 'https://kaufleuten.ch/event/late-night-switzerland-mit-stefan-bsser-comedy-srf-22', '2027-03-14', '18:00', 'late night switzerland von srf mit stefan busser comedy')"
+      ],
+      "field_sources": {
+        "title": "kaufleuten",
+        "date": "kaufleuten",
+        "time": "kaufleuten",
+        "start_at": "kaufleuten",
+        "time_unknown": "kaufleuten",
+        "venue": "kaufleuten",
+        "category": "kaufleuten",
+        "tags": "kaufleuten",
+        "status": "kaufleuten",
+        "price_chf": "kaufleuten",
+        "image_url": "kaufleuten",
+        "image_source": "kaufleuten",
+        "image_type": "kaufleuten",
+        "first_seen": "kaufleuten",
+        "last_seen": "kaufleuten"
       },
       "match_confidence": "independent"
     },

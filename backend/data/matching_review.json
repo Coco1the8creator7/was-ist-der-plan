@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:38:25+01:00",
+  "generated_at": "2026-12-18T14:01:35+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
@@ -544,6 +544,30 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "dampfzentrale_bern-c494a2c3aa710c02",
+      "right": "dampfzentrale_bern-2c28814cef309f42",
+      "date": "2027-01-22",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "dampfzentrale_bern-d5792f7d7389f8c9",
+      "right": "dampfzentrale_bern-a7fb70b4ee0610a1",
+      "date": "2027-01-23",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "plaza-7e4538d9a180cbb2",
+      "right": "plaza-7e4538d9a180cbb2",
+      "date": "2026-12-31",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
     },
     {
       "left": "kulturzueri-cb161586b3f691bb",
