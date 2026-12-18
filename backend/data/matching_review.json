@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:15:44+01:00",
+  "generated_at": "2026-12-18T06:38:25+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
@@ -538,6 +538,14 @@
       "reason": "shared_title_tokens"
     },
     {
+      "left": "gemeinde_uster-90f8c532d30e0f90",
+      "right": "gemeinde_uster-92781a644726f179",
+      "date": "2027-01-31",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
+    },
+    {
       "left": "kulturzueri-cb161586b3f691bb",
       "right": "kulturzueri-ecce0cbb273bc511",
       "date": "2026-12-11",
@@ -562,36 +570,12 @@
       "reason": "same_title_time_unverified"
     },
     {
-      "left": "gemeinde_uster-5684083085329471",
-      "right": "kulturzueri-896e731c5bc84e67",
-      "date": "2026-12-10",
-      "score": 85,
-      "level": "probable",
-      "reason": "same_title_time_unverified"
-    },
-    {
       "left": "friedas_ausgangheute-043b9fca5459cda1",
       "right": "friedas_buexe-ca1cd2557f4f851c",
       "date": "2026-12-19",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
-    },
-    {
-      "left": "exil-899cee61fefe8b39",
-      "right": "kulturzueri-21e03bff673e0c72",
-      "date": "2026-12-10",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "gemeinde_uster-c17d4089a700df0f",
-      "right": "kulturzueri-6f5376673231b141",
-      "date": "2026-12-10",
-      "score": 85,
-      "level": "probable",
-      "reason": "similar_title"
     },
     {
       "left": "gemeinde_uster-38c6ed15601b0cab",
