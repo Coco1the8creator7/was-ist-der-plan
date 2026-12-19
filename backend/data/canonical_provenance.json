@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:28:57+01:00",
+  "generated_at": "2026-12-19T13:32:44+01:00",
   "events": [
     {
       "id": "gemeinde_thalwil-7c9e6a4261d99f2d",
@@ -45144,6 +45144,28 @@
       "match_confidence": "independent"
     },
     {
+      "id": "exil-2d1eece8f405abea",
+      "raw_keys": [
+        "('exil', 'https://exil.club/events/ronin-04-01-27', '2027-01-04', '20:30', 'montags 1153 nik bartsch s ronin')"
+      ],
+      "field_sources": {
+        "title": "exil",
+        "date": "exil",
+        "time": "exil",
+        "start_at": "exil",
+        "venue": "exil",
+        "category": "exil",
+        "tags": "exil",
+        "status": "exil",
+        "image_url": "exil",
+        "image_source": "exil",
+        "image_type": "exil",
+        "first_seen": "exil",
+        "last_seen": "exil"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "gemeinde_uster-01fd625b241f6606",
       "raw_keys": [
         "('gemeinde_uster', '7891789', '2027-01-05')"
@@ -51358,6 +51380,28 @@
         "retained_fields": "stadt_zuerich",
         "first_seen": "stadt_zuerich",
         "last_seen": "stadt_zuerich"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "exil-6fd1f1c2807ead12",
+      "raw_keys": [
+        "('exil', 'https://exil.club/events/nik-baertschs-ronin-11-01-27', '2027-01-11', '20:30', 'montags 1154 nik bartschs ronin')"
+      ],
+      "field_sources": {
+        "title": "exil",
+        "date": "exil",
+        "time": "exil",
+        "start_at": "exil",
+        "venue": "exil",
+        "category": "exil",
+        "tags": "exil",
+        "status": "exil",
+        "image_url": "exil",
+        "image_source": "exil",
+        "image_type": "exil",
+        "first_seen": "exil",
+        "last_seen": "exil"
       },
       "match_confidence": "independent"
     },
@@ -58158,6 +58202,28 @@
       "match_confidence": "independent"
     },
     {
+      "id": "exil-739b8a78cb7f8ba9",
+      "raw_keys": [
+        "('exil', 'https://exil.club/events/ronin-18-01-27', '2027-01-18', '20:30', 'montags 1155 nik bartsch s ronin')"
+      ],
+      "field_sources": {
+        "title": "exil",
+        "date": "exil",
+        "time": "exil",
+        "start_at": "exil",
+        "venue": "exil",
+        "category": "exil",
+        "tags": "exil",
+        "status": "exil",
+        "image_url": "exil",
+        "image_source": "exil",
+        "image_type": "exil",
+        "first_seen": "exil",
+        "last_seen": "exil"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "gemeinde_uster-166cf61009619cb8",
       "raw_keys": [
         "('gemeinde_uster', '7891888', '2027-01-19')"
@@ -64500,6 +64566,28 @@
       "match_confidence": "independent"
     },
     {
+      "id": "exil-5e74d4b07c462a63",
+      "raw_keys": [
+        "('exil', 'https://exil.club/events/ronin-25-01-27', '2027-01-25', '20:30', 'montags 1156 nik bartsch s ronin')"
+      ],
+      "field_sources": {
+        "title": "exil",
+        "date": "exil",
+        "time": "exil",
+        "start_at": "exil",
+        "venue": "exil",
+        "category": "exil",
+        "tags": "exil",
+        "status": "exil",
+        "image_url": "exil",
+        "image_source": "exil",
+        "image_type": "exil",
+        "first_seen": "exil",
+        "last_seen": "exil"
+      },
+      "match_confidence": "independent"
+    },
+    {
       "id": "gemeinde_thalwil-91851769ecda4f7e",
       "raw_keys": [
         "('gemeinde_thalwil', '7724518', '2027-01-26')"
@@ -67061,6 +67149,30 @@
         "date_precision": "gemeinde_kloten",
         "first_seen": "gemeinde_kloten",
         "last_seen": "gemeinde_kloten"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "dynamo-8acfe2bb70b811e3",
+      "raw_keys": [
+        "('dynamo', 'https://dynamo.ch/kurs/crashkurs-risografie-13', '2027-01-29', '09:00', 'crashkurs risografie')"
+      ],
+      "field_sources": {
+        "title": "dynamo",
+        "date": "dynamo",
+        "time": "dynamo",
+        "start_at": "dynamo",
+        "time_unknown": "dynamo",
+        "venue": "dynamo",
+        "category": "dynamo",
+        "tags": "dynamo",
+        "status": "dynamo",
+        "price_chf": "dynamo",
+        "image_url": "dynamo",
+        "image_source": "dynamo",
+        "image_type": "dynamo",
+        "first_seen": "dynamo",
+        "last_seen": "dynamo"
       },
       "match_confidence": "independent"
     },
@@ -69979,6 +70091,30 @@
         "last_seen": "kaufleuten"
       },
       "match_confidence": "uncertain"
+    },
+    {
+      "id": "dynamo-0790777d809cc1d0",
+      "raw_keys": [
+        "('dynamo', 'https://dynamo.ch/veranstaltung/bergmal-presents-hubris-alles-club', '2027-01-31', '19:00', 'bergmal presents hubris alles club')"
+      ],
+      "field_sources": {
+        "title": "dynamo",
+        "date": "dynamo",
+        "time": "dynamo",
+        "start_at": "dynamo",
+        "time_unknown": "dynamo",
+        "venue": "dynamo",
+        "category": "dynamo",
+        "tags": "dynamo",
+        "status": "dynamo",
+        "price_chf": "dynamo",
+        "image_url": "dynamo",
+        "image_source": "dynamo",
+        "image_type": "dynamo",
+        "first_seen": "dynamo",
+        "last_seen": "dynamo"
+      },
+      "match_confidence": "independent"
     },
     {
       "id": "exil-f3b855f6ee79f7bc",
