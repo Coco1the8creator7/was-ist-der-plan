@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:32:44+01:00",
+  "generated_at": "2026-12-19T22:29:56+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
@@ -629,6 +629,14 @@
       "left": "friedas_buexe-267c0f02ad4464d8",
       "right": "friedas_buexe-fa158452d2076482",
       "date": "2026-12-18",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "kulturzueri-fd86fb772cea5695",
+      "right": "kulturzueri-c2f9caf8f077d997",
+      "date": "2027-01-03",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
