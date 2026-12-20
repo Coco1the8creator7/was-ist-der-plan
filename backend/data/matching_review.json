@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:19:30+01:00",
+  "generated_at": "2026-12-20T13:38:36+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
@@ -541,6 +541,22 @@
       "left": "plaza-7e4538d9a180cbb2",
       "right": "plaza-7e4538d9a180cbb2",
       "date": "2026-12-31",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "dynamo-411af0ca945de7b2",
+      "right": "dynamo-c7af75ee41d69bf0",
+      "date": "2027-01-27",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "moods-62079203e3d1513b",
+      "right": "moods-4fb1e3a8b211d344",
+      "date": "2026-12-20",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
