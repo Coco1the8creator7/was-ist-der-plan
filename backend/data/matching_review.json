@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:29:56+01:00",
+  "generated_at": "2026-12-20T06:19:30+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
@@ -40,14 +40,6 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
-    },
-    {
-      "left": "gemeinde_kloten-b72e801071b57246",
-      "right": "gemeinde_kloten-532d8b141363e85f",
-      "date": "2026-12-12",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
     },
     {
       "left": "gemeinde_kloten-51c78e1bc165434f",
@@ -138,14 +130,6 @@
       "reason": "shared_title_tokens"
     },
     {
-      "left": "exil-8b97be08be8e6be2",
-      "right": "exil-8b97be08be8e6be2",
-      "date": "2026-12-12",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
       "left": "exil-24e5db468204e57b",
       "right": "exil-24e5db468204e57b",
       "date": "2026-12-18",
@@ -157,14 +141,6 @@
       "left": "isc_bern-eb889dca47c62ea3",
       "right": "isc_bern-144c53aa9d088672",
       "date": "2026-12-31",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "dynamo-c562b28d2fe2c3e3",
-      "right": "dynamo-9fee262f2cee6778",
-      "date": "2026-12-12",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
@@ -578,28 +554,12 @@
       "reason": "same_title_time_unverified"
     },
     {
-      "left": "gemeinde_thalwil-61753f1df4410270",
-      "right": "kulturzueri-0c53f5f911af43d4",
-      "date": "2026-12-12",
-      "score": 85,
-      "level": "probable",
-      "reason": "same_title_time_unverified"
-    },
-    {
       "left": "friedas_ausgangheute-043b9fca5459cda1",
       "right": "friedas_buexe-ca1cd2557f4f851c",
       "date": "2026-12-19",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
-    },
-    {
-      "left": "gemeinde_uster-38c6ed15601b0cab",
-      "right": "kulturzueri-c51ec89338059ac7",
-      "date": "2026-12-12",
-      "score": 85,
-      "level": "probable",
-      "reason": "similar_title"
     },
     {
       "left": "gemeinde_thalwil-2b7268955076933f",
