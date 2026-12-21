@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:46:51+01:00",
+  "generated_at": "2026-12-21T06:54:54+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
@@ -13,14 +13,6 @@
       "left": "gemeinde_kloten-518a29b48a9829a9",
       "right": "gemeinde_kloten-cf879dcffa75cb0d",
       "date": "2026-12-27",
-      "score": 85,
-      "level": "probable",
-      "reason": "same_title_time_unverified"
-    },
-    {
-      "left": "gemeinde_uster-c69e4bab43495880",
-      "right": "gemeinde_uster-524f422a358ca41f",
-      "date": "2026-12-13",
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
@@ -45,14 +37,6 @@
       "left": "gemeinde_kloten-51c78e1bc165434f",
       "right": "gemeinde_kloten-066aceab96cc89d1",
       "date": "2026-12-19",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "gemeinde_kloten-d39ad8cd511b0ca4",
-      "right": "gemeinde_kloten-11cb54a717f3fa84",
-      "date": "2026-12-13",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
@@ -112,14 +96,6 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
-    },
-    {
-      "left": "dynamo-7c02c7863f7bab01",
-      "right": "dynamo-eb28cd2f691be9c5",
-      "date": "2026-12-13",
-      "score": 85,
-      "level": "probable",
-      "reason": "similar_title"
     },
     {
       "left": "kaufleuten-132aa7f328db1a14",
@@ -378,30 +354,6 @@
       "reason": "shared_title_tokens"
     },
     {
-      "left": "dynamo-7c02c7863f7bab01",
-      "right": "dynamo-dfe7d98845fa0271",
-      "date": "2026-12-13",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "dynamo-eb28cd2f691be9c5",
-      "right": "dynamo-dfe7d98845fa0271",
-      "date": "2026-12-13",
-      "score": 85,
-      "level": "probable",
-      "reason": "similar_title"
-    },
-    {
-      "left": "gemeinde_koeniz-a051e88c3971f67d",
-      "right": "gemeinde_koeniz-4bdb0cc6ec6ae74f",
-      "date": "2026-12-13",
-      "score": 85,
-      "level": "probable",
-      "reason": "similar_title"
-    },
-    {
       "left": "gemeinde_uster-72df40e1a1d6e987",
       "right": "gemeinde_uster-b3f1b62ae0be60b4",
       "date": "2027-01-03",
@@ -568,6 +520,14 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "friedas_ausgangheute-1e203d673791b780",
+      "right": "friedas_buexe-9ecc543f0961f359",
+      "date": "2026-12-23",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
     },
     {
       "left": "friedas_ausgangheute-043b9fca5459cda1",
