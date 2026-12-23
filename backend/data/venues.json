@@ -1236,7 +1236,7 @@
     }
   },
   "theaterstrasse|6|winterthur": {
-    "checked_at": "2026-11-20T02:06:40.328036+01:00",
+    "checked_at": "2026-12-24T00:42:14.233825+01:00",
     "query": [
       "Theaterstrasse",
       "6",
@@ -3874,5 +3874,21 @@
       "Ostermundigen"
     ],
     "result": null
+  },
+  "giebeleichstrasse|48|glattbrugg": {
+    "checked_at": "2026-12-24T00:42:14.233825+01:00",
+    "query": [
+      "Giebeleichstrasse",
+      "48",
+      "Glattbrugg"
+    ],
+    "result": {
+      "latitude": 47.42789077758789,
+      "longitude": 8.56452751159668,
+      "address_label": "Giebeleichstrasse 48 8152 Glattbrugg",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "24127_0"
+    }
   }
 }
