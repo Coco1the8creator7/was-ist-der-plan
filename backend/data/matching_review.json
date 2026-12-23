@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:16:33+01:00",
+  "generated_at": "2026-12-23T15:03:10+01:00",
   "candidates": [
     {
       "left": "stadt_zuerich-9a4b6e05a54f9aab",
@@ -509,6 +509,30 @@
       "left": "kaufleuten-deb81f4a6afd2974",
       "right": "kaufleuten-deb81f4a6afd2974",
       "date": "2027-02-10",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "friedas_ausgangheute-d80521e9faf5cfe5",
+      "right": "friedas_buexe-511f47d436080687",
+      "date": "2026-12-27",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "friedas_ausgangheute-9867d1fee74e5f12",
+      "right": "friedas_buexe-47a97b0aead221b6",
+      "date": "2026-12-25",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "friedas_ausgangheute-7b90c745600de90e",
+      "right": "friedas_buexe-aee83d23d11f7bb9",
+      "date": "2026-12-26",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
