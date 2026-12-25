@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:29:53+01:00",
+  "generated_at": "2026-12-25T19:50:49+01:00",
   "events": [
     {
       "id": "gemeinde_uster-f81a5c3ced4da626",
@@ -14522,32 +14522,6 @@
       "match_confidence": "independent"
     },
     {
-      "id": "gemeinde_kloten-caa9a9b8e92fbe59",
-      "raw_keys": [
-        "('gemeinde_kloten', '7417789', '2026-12-25')"
-      ],
-      "field_sources": {
-        "title": "gemeinde_kloten",
-        "date": "gemeinde_kloten",
-        "time_unknown": "gemeinde_kloten",
-        "venue": "gemeinde_kloten",
-        "category": "gemeinde_kloten",
-        "tags": "gemeinde_kloten",
-        "status": "gemeinde_kloten",
-        "region": "gemeinde_kloten",
-        "city": "gemeinde_kloten",
-        "municipality": "gemeinde_kloten",
-        "country": "gemeinde_kloten",
-        "original_title": "gemeinde_kloten",
-        "organizer": "gemeinde_kloten",
-        "source_event_id": "gemeinde_kloten",
-        "date_precision": "gemeinde_kloten",
-        "first_seen": "gemeinde_kloten",
-        "last_seen": "gemeinde_kloten"
-      },
-      "match_confidence": "independent"
-    },
-    {
       "id": "gemeinde_kloten-0ca13773dfe6d609",
       "raw_keys": [
         "('gemeinde_kloten', '7807033', '2026-12-25')"
@@ -23812,10 +23786,9 @@
         "source_event_id": "kulturzueri",
         "classification_context": "kulturzueri",
         "end_at": "kulturzueri",
+        "retained_fields": "kulturzueri",
         "first_seen": "kulturzueri",
-        "last_seen": "kulturzueri",
-        "coordinate_source": "kulturzueri",
-        "coordinate_precision": "kulturzueri"
+        "last_seen": "kulturzueri"
       },
       "match_confidence": "independent"
     },
@@ -44202,7 +44175,8 @@
     {
       "id": "dynamo-aeba52d4b490c1e1",
       "raw_keys": [
-        "('dynamo', 'https://dynamo.ch/kurs/einfuehrungskurs-3d-druck-mit-keramik-12', '2027-01-17', '09:15', 'einfuhrungskurs 3d druck mit keramik')"
+        "('dynamo', 'https://dynamo.ch/kurs/einfuehrungskurs-3d-druck-mit-keramik-12', '2027-01-17', '09:15', 'einfuhrungskurs 3d druck mit keramik')",
+        "('dynamo', 'https://dynamo.ch/kurs/einfuehrungskurs-3d-druck-mit-keramik-0', '2027-01-17', '09:15', 'einfuhrungskurs 3d druck mit keramik')"
       ],
       "field_sources": {
         "title": "dynamo",
@@ -44221,7 +44195,7 @@
         "first_seen": "dynamo",
         "last_seen": "dynamo"
       },
-      "match_confidence": "independent"
+      "match_confidence": "certain"
     },
     {
       "id": "dynamo-f8ac98616a849684",
@@ -45721,7 +45695,8 @@
       "id": "dynamo-68a1b46f8dbefb89",
       "raw_keys": [
         "('dynamo', 'https://dynamo.ch/kurs/einfuehrungskurs-3d-druck-mit-keramik-11', '2027-01-19', '18:30', 'einfuhrungskurs 3d druck mit keramik')",
-        "('dynamo', 'https://dynamo.ch/kurs/einfuehrungskurs-3d-druck-mit-keramik-12', '2027-01-19', '18:30', 'einfuhrungskurs 3d druck mit keramik')"
+        "('dynamo', 'https://dynamo.ch/kurs/einfuehrungskurs-3d-druck-mit-keramik-12', '2027-01-19', '18:30', 'einfuhrungskurs 3d druck mit keramik')",
+        "('dynamo', 'https://dynamo.ch/kurs/einfuehrungskurs-3d-druck-mit-keramik-0', '2027-01-19', '18:30', 'einfuhrungskurs 3d druck mit keramik')"
       ],
       "field_sources": {
         "title": "dynamo",
@@ -49031,7 +49006,7 @@
         "original_title": "onthur",
         "source_event_id": "onthur",
         "first_seen": "onthur",
-        "last_seen": "petzi",
+        "last_seen": "onthur",
         "description": "petzi",
         "organizer": "petzi",
         "classification_context": "petzi",
@@ -84334,6 +84309,31 @@
         "date_precision": "gemeinde_kloten",
         "first_seen": "gemeinde_kloten",
         "last_seen": "gemeinde_kloten"
+      },
+      "match_confidence": "independent"
+    },
+    {
+      "id": "gemeinde_koeniz-8e6f8f94c253170f",
+      "raw_keys": [
+        "('gemeinde_koeniz', 'https://koeniz.ch/freizeit/veranstaltungen.page/1093/event/12503/eventdate/9345', '2027-03-25', '19:30', 'donald i der zar von stefano massini')"
+      ],
+      "field_sources": {
+        "title": "gemeinde_koeniz",
+        "date": "gemeinde_koeniz",
+        "time": "gemeinde_koeniz",
+        "start_at": "gemeinde_koeniz",
+        "time_unknown": "gemeinde_koeniz",
+        "venue": "gemeinde_koeniz",
+        "category": "gemeinde_koeniz",
+        "tags": "gemeinde_koeniz",
+        "status": "gemeinde_koeniz",
+        "city": "gemeinde_koeniz",
+        "municipality": "gemeinde_koeniz",
+        "region": "gemeinde_koeniz",
+        "canton": "gemeinde_koeniz",
+        "country": "gemeinde_koeniz",
+        "first_seen": "gemeinde_koeniz",
+        "last_seen": "gemeinde_koeniz"
       },
       "match_confidence": "independent"
     },
