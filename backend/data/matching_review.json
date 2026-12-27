@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-26T23:05:10+01:00",
+  "generated_at": "2026-12-27T07:01:37+01:00",
   "candidates": [
-    {
-      "left": "stadt_zuerich-9a4b6e05a54f9aab",
-      "right": "stadt_zuerich-5889642a3bb739b4",
-      "date": "2026-12-19",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
     {
       "left": "gemeinde_kloten-518a29b48a9829a9",
       "right": "gemeinde_kloten-cf879dcffa75cb0d",
@@ -24,14 +16,6 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
-    },
-    {
-      "left": "gemeinde_kloten-51c78e1bc165434f",
-      "right": "gemeinde_kloten-066aceab96cc89d1",
-      "date": "2026-12-19",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
     },
     {
       "left": "gemeinde_kloten-ba6f487c301e9d1d",
@@ -509,14 +493,6 @@
       "left": "friedas_ausgangheute-1e203d673791b780",
       "right": "friedas_buexe-9ecc543f0961f359",
       "date": "2026-12-23",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "friedas_ausgangheute-043b9fca5459cda1",
-      "right": "friedas_buexe-ca1cd2557f4f851c",
-      "date": "2026-12-19",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
