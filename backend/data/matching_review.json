@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:25:27+01:00",
+  "generated_at": "2026-12-29T21:10:37+01:00",
   "candidates": [
     {
       "left": "gemeinde_kloten-518a29b48a9829a9",
@@ -456,6 +456,22 @@
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "dachstock_bern-f25a29828d8288bb",
+      "right": "dachstock_bern-6dba9a3d9497e3b1",
+      "date": "2027-02-10",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
+      "left": "dachstock_bern-8b915be519dfa9b0",
+      "right": "dachstock_bern-3ce2eae2051fb75c",
+      "date": "2027-03-19",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
     },
     {
       "left": "friedas_ausgangheute-d80521e9faf5cfe5",

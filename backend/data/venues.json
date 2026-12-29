@@ -80,7 +80,7 @@
     }
   },
   "kirchgasse|14|zurich": {
-    "checked_at": "2026-11-20T02:06:40.328036+01:00",
+    "checked_at": "2026-12-29T21:35:59.367003+01:00",
     "query": [
       "Kirchgasse",
       "14",
@@ -802,7 +802,7 @@
     }
   },
   "kirchgasse|13|zurich": {
-    "checked_at": "2026-11-20T02:06:40.328036+01:00",
+    "checked_at": "2026-12-29T21:35:59.367003+01:00",
     "query": [
       "Kirchgasse",
       "13",
@@ -1172,7 +1172,7 @@
     }
   },
   "germaniastrasse|99|zurich": {
-    "checked_at": "2026-11-24T01:27:22.621777+01:00",
+    "checked_at": "2026-12-29T21:35:59.367003+01:00",
     "query": [
       "Germaniastrasse",
       "99",
@@ -1572,7 +1572,7 @@
     }
   },
   "kanonengasse|20|zurich": {
-    "checked_at": "2026-11-21T01:26:37.768918+01:00",
+    "checked_at": "2026-12-29T21:35:59.367003+01:00",
     "query": [
       "Kanonengasse",
       "20",
@@ -3889,6 +3889,38 @@
       "coordinate_source": "geo.admin.ch official address directory",
       "coordinate_precision": "building",
       "feature_id": "24127_0"
+    }
+  },
+  "bahnhofstrasse|4|schlieren": {
+    "checked_at": "2026-12-29T21:35:59.367003+01:00",
+    "query": [
+      "Bahnhofstrasse",
+      "4",
+      "Schlieren"
+    ],
+    "result": {
+      "latitude": 47.398555755615234,
+      "longitude": 8.448362350463867,
+      "address_label": "Bahnhofstrasse 4 8952 Schlieren",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "120167_0"
+    }
+  },
+  "seestrasse|27|zurich": {
+    "checked_at": "2026-12-29T21:35:59.367003+01:00",
+    "query": [
+      "Seestrasse",
+      "27",
+      "Zürich"
+    ],
+    "result": {
+      "latitude": 47.36330032348633,
+      "longitude": 8.53154182434082,
+      "address_label": "Seestrasse 27 8002 Zürich",
+      "coordinate_source": "geo.admin.ch official address directory",
+      "coordinate_precision": "building",
+      "feature_id": "9001794_1"
     }
   }
 }
