@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:51:20+01:00",
+  "generated_at": "2026-12-30T22:55:14+01:00",
   "candidates": [
     {
       "left": "gemeinde_kloten-518a29b48a9829a9",
@@ -466,6 +466,46 @@
       "reason": "shared_title_tokens"
     },
     {
+      "left": "kaufleuten-1d4e62c4b0a3d4c9",
+      "right": "kaufleuten-70a921875ea4fdb5",
+      "date": "2026-12-31",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "kaufleuten-fc12a09ea0911d18",
+      "right": "kaufleuten-70a921875ea4fdb5",
+      "date": "2026-12-31",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "kaufleuten-1d4e62c4b0a3d4c9",
+      "right": "kaufleuten-70a921875ea4fdb5",
+      "date": "2026-12-31",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "plaza-f4ea672c9e337792",
+      "right": "plaza-f4ea672c9e337792",
+      "date": "2027-01-01",
+      "score": 65,
+      "level": "uncertain",
+      "reason": "shared_title_tokens"
+    },
+    {
+      "left": "supermarket-b41d7f9f58d30039",
+      "right": "ubwg-b37d63a6504b007c",
+      "date": "2026-12-31",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
       "left": "friedas_ausgangheute-d80521e9faf5cfe5",
       "right": "friedas_buexe-511f47d436080687",
       "date": "2026-12-27",
@@ -528,6 +568,14 @@
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
+    },
+    {
+      "left": "gemeinde_thalwil-cd169253eb632812",
+      "right": "kulturzueri-e87dd4ce19b9c561",
+      "date": "2027-01-12",
+      "score": 85,
+      "level": "probable",
+      "reason": "same_title_time_unverified"
     }
   ]
 }
