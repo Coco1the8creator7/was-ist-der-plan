@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:59:23+01:00",
+  "generated_at": "2027-01-01T08:16:16+01:00",
   "candidates": [
     {
       "left": "gemeinde_kloten-518a29b48a9829a9",
@@ -37,22 +37,6 @@
       "left": "kaufleuten-1d4e62c4b0a3d4c9",
       "right": "kaufleuten-fc12a09ea0911d18",
       "date": "2026-12-31",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "isc_bern-3fe23987e06268ed",
-      "right": "isc_bern-49195fec7c1b0948",
-      "date": "2026-12-24",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
-      "left": "isc_bern-3fe23987e06268ed",
-      "right": "isc_bern-8c93d5f39f9d2247",
-      "date": "2026-12-24",
       "score": 65,
       "level": "uncertain",
       "reason": "shared_title_tokens"
@@ -362,30 +346,6 @@
       "reason": "similar_title"
     },
     {
-      "left": "gemeinde_uster-8a621e431beef936",
-      "right": "gemeinde_uster-8650278f01fe82f1",
-      "date": "2026-12-24",
-      "score": 85,
-      "level": "probable",
-      "reason": "same_title_time_unverified"
-    },
-    {
-      "left": "gemeinde_uster-8a621e431beef936",
-      "right": "gemeinde_uster-42a142d3fd81d471",
-      "date": "2026-12-24",
-      "score": 85,
-      "level": "probable",
-      "reason": "same_title_time_unverified"
-    },
-    {
-      "left": "gemeinde_uster-8650278f01fe82f1",
-      "right": "gemeinde_uster-42a142d3fd81d471",
-      "date": "2026-12-24",
-      "score": 85,
-      "level": "probable",
-      "reason": "same_title_time_unverified"
-    },
-    {
       "left": "kaufleuten-eb8227528df04949",
       "right": "kaufleuten-eb8227528df04949",
       "date": "2027-01-19",
@@ -514,6 +474,14 @@
       "reason": "shared_title_tokens"
     },
     {
+      "left": "supermarket-f4a73a35c39ac4e7",
+      "right": "ubwg-d32f771f29940e2f",
+      "date": "2027-01-09",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
+    },
+    {
       "left": "friedas_ausgangheute-9867d1fee74e5f12",
       "right": "friedas_buexe-47a97b0aead221b6",
       "date": "2026-12-25",
@@ -554,20 +522,20 @@
       "reason": "shared_title_tokens"
     },
     {
-      "left": "petzi-3cbdf0fdc16bb64c",
-      "right": "onthur-d7341c4ea47d790c",
-      "date": "2026-12-24",
-      "score": 65,
-      "level": "uncertain",
-      "reason": "shared_title_tokens"
-    },
-    {
       "left": "gemeinde_thalwil-cd169253eb632812",
       "right": "kulturzueri-e87dd4ce19b9c561",
       "date": "2027-01-12",
       "score": 85,
       "level": "probable",
       "reason": "same_title_time_unverified"
+    },
+    {
+      "left": "kauz-dee458a689557ecf",
+      "right": "ubwg-b41e38e5b21c153c",
+      "date": "2027-02-06",
+      "score": 85,
+      "level": "probable",
+      "reason": "similar_title"
     }
   ]
 }
